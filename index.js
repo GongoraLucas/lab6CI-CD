@@ -15,7 +15,7 @@ app.get('/saludo/:nombre', (req, res) => {
     const { nombre } = req.params;
     res.status(200).json({
         mensaje: `Hola, ${nombre}`,
-        estado: 'API disponible'
+        estado: 'API disponible  Lucas Góngora'
     });
 });
 
