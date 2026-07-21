@@ -7,7 +7,7 @@ app.use(express.json());
 app.get('/', (req, res) => {
     res.status(200).json({
         mensaje: 'CI/CD Funcionando correctamente',
-        servicio: 'API Express desplegada en Vercel'
+        servicio: 'API  Express desplegada en Vercel'
     });
 });
 
